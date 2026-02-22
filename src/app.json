@@ -1,0 +1,11 @@
+{
+  "type": "StrictMode",
+  "children": [
+    {
+      "type": "JMapperErrorBoundary",
+      "children": [
+        { "type": "Dashboard", "props": { "user": "{{user}}" } }
+      ]
+    }
+  ]
+}

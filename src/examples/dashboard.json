@@ -1,0 +1,24 @@
+{
+  "type": "div",
+  "props": { "className": "dashboard" },
+  "children": [
+    { "type": "h1", "text": "Hello {{user.name}}" },
+    { "if": "active", "type": "p", "text": "Status: active" },
+    {
+      "type": "ul",
+      "children": [
+        {
+          "repeat": "items",
+          "type": "li",
+          "props": { "key": "{{item.id}}" },
+          "children": [
+            { "type": "span", "text": "{{item.text}}" },
+            { "type": "button", "props": { "onClick": "remove(item.id)" }, "text": "Remove" }
+          ]
+        }
+      ]
+    },
+    { "type": "button", "props": { "onClick": "addItem()" }, "text": "Add item" },
+    { "type": "button", "props": { "onClick": "toggle()" }, "text": "Toggle" }
+  ]
+}
